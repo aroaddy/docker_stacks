@@ -31,7 +31,7 @@ services:
     volumes:
       - /etc/localtime:/etc/localtime:ro
       - /opt/docker/frigate/config:/config
-      - /miniMedia/Frigate:/media/frigate
+      - /mnt/miniMedia/Frigate:/media/frigate
       - type: tmpfs
         target: /tmp/cache
         tmpfs:
